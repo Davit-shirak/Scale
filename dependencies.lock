@@ -1,0 +1,32 @@
+dependencies:
+  espressif/esp_lcd_sh1107:
+    dependencies: []
+    source:
+      path: /home/dav/Ework/integralForceSDMMC/components/espressif__esp_lcd_sh1107
+      type: local
+    version: 1.1.0
+  espressif/esp_lvgl_port:
+    dependencies: []
+    source:
+      path: /home/dav/Ework/integralForceSDMMC/components/espressif__esp_lvgl_port
+      type: local
+    version: 1.4.0
+  idf:
+    source:
+      type: idf
+    version: 5.4.0
+  lvgl/lvgl:
+    component_hash: d7c1ac037ae6e85d94897f807d6e7ba0946a83e720074fc95a4f6241da9f9f53
+    dependencies: []
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 8.4.0
+direct_dependencies:
+- espressif/esp_lcd_sh1107
+- espressif/esp_lvgl_port
+- idf
+- lvgl/lvgl
+manifest_hash: 0d6217add544bfcbcc92337af8e8bdc81f75031e4f9b45aa6ccb7227faeea58e
+target: esp32
+version: 2.0.0
